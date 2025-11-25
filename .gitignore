@@ -1,0 +1,58 @@
+# Global
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.env
+.env.*
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Android
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+local.properties
+*.iml
+
+# Java
+backend/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# VS Code
+.vscode/
+
+# Misc
+node_modules/
+
+# Ignore test output
+**/test-output/
+
+# Ignore generated files
+**/generated/
+
+# Ignore backup files
+*~
+*.bak
+
+# Ignore OS-specific files
+Desktop.ini
+
+# Ignore build tools
+build/

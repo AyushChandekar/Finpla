@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Service Health Status"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/tvBackendStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Backend: Not checked"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvAiStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI Service: Not checked"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnCheckBackend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check Backend"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btnCheckAi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check AI Service"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnCheckBoth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check Both Services"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>
