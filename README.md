@@ -1,4 +1,8 @@
-# FinPla Monorepo
+# FinPla 
+
+
+Steps and requirements to Run on local device:
+FinPla is a personal finance management application that helps users track their expenses, categorize transactions, and receive financial advice using AI.
 
 Modules:
 - android: Android app (Java, MVVM)
@@ -29,3 +33,12 @@ Quick start
   - Open android/ in Android Studio
   - Add google-services.json to android/app/
   - Set backend base URL to http://10.0.2.2:8080 for emulator
+
+
+Authorship & Rights
+This report and the Finpla project were created and authored by Ayush Chandekar. All
+content, design, and implementation are original works. Unauthorized reproduction or
+distribution of this material is prohibited without explicit permission from the author.
+Prepared by: Ayush Chandekar
+Role: Full Stack Developer
+Contact: ayushcreations2005@gmail.com
